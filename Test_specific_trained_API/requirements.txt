@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+ollama
+python-dotenv
+pandas
+langchain-ollama
+langchain-core
+requests
+openai-whisper
+torch
